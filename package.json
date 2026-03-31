@@ -1,0 +1,34 @@
+{
+  "name": "peoplelink-vc-static",
+  "version": "1.0.0",
+  "description": "Professional video conferencing platform - Static website with PM2",
+  "main": "server.js",
+  "scripts": {
+    "start": "pm2 start ecosystem.config.js --env production",
+    "dev": "pm2 start ecosystem.config.js --env development --watch",
+    "stop": "pm2 stop peoplelink-vc",
+    "restart": "pm2 restart peoplelink-vc",
+    "delete": "pm2 delete peoplelink-vc",
+    "logs": "pm2 logs peoplelink-vc",
+    "monit": "pm2 monit",
+    "status": "pm2 status"
+  },
+  "dependencies": {
+    "compression": "^1.7.4",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "pm2": "^5.4.3"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "keywords": [
+    "video-conferencing",
+    "webrtc",
+    "static-website",
+    "pm2"
+  ],
+  "author": "",
+  "license": "MIT"
+}
